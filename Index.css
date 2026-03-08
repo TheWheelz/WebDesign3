@@ -1,0 +1,81 @@
+.nav{display: flex
+    ;
+align-items: center;
+justify-content: space-between;
+background-color: rgb(17, 187, 187);
+font-size: 20px;
+}
+.left-nav{display: flex;
+align-items: center;
+}
+.left-nav img{
+    height: 50px;
+    padding: 10px; 
+}
+.left-nav span{
+    color: #2e0e86;
+
+}
+
+.right-nav a{
+    justify-items: space-around;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-right: 10px;
+    color: #2e0e86;
+
+}
+
+.body{margin: 0px;
+display: block;
+padding: 0px;}
+.banner{
+    background: url(Images/Background\ Cover.svg.svg);
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Merriweather", serif;
+    background-size: 100% ;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.banner-text h1{
+    margin: 0px;
+    padding-top:50%;
+    font-family: "Merriweather", serif;
+    font-size: 35px;
+    color: rgb(65, 31, 65);
+    
+}
+.banner-text h2{
+    display: flex;
+    font-family: "Syne Mono", monospace;
+    padding-top: 5%;
+}
+.banner-text mark{
+    color: rgb(233, 38, 240);
+    background-color: rgb(237, 249, 252);
+    border-radius: 30px;
+    align-content: center;
+    padding-left: 2px;
+}
+.banner img{
+    width: 300px;
+    padding: 20px;
+    padding-top: 100px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40%;
+}
+.second-picture{
+    padding-top: 100px;
+}
+.second-picture button{
+   
+}
+
+.Signup {
+    width:200px;
+    margin: 0 auto;
+    padding: 10px;
+}
